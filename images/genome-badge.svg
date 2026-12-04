@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="28 22 350 350" role="img" aria-label="Badge: a genome of four banded chromosomes, from tallest to shortest, inside a circle; the tallest rises out of the top of the circle">
+<defs><clipPath id="ch0"><path d="M102 68.0 A22.0 22.0 0 0 1 146 68.0 L146 119 Q137 128 146 137 L146 306.0 A22.0 22.0 0 0 1 102 306.0 L102 137 Q111 128 102 119 Z"/></clipPath>
+<clipPath id="ch1"><path d="M162 172.0 A22.0 22.0 0 0 1 206 172.0 L206 187 Q197 196 206 205 L206 306.0 A22.0 22.0 0 0 1 162 306.0 L162 205 Q171 196 162 187 Z"/></clipPath>
+<clipPath id="ch2"><path d="M222 212.0 A22.0 22.0 0 0 1 266 212.0 L266 223 Q257 232 266 241 L266 306.0 A22.0 22.0 0 0 1 222 306.0 L222 241 Q231 232 222 223 Z"/></clipPath>
+<clipPath id="ch3"><path d="M282 256.0 A20.0 20.0 0 0 1 322 256.0 L322 253 Q313 262 322 271 L322 308.0 A20.0 20.0 0 0 1 282 308.0 L282 271 Q291 262 282 253 Z"/></clipPath></defs>
+<circle cx="200" cy="215" r="150" fill="#FFF6E5"/>
+<circle cx="200" cy="215" r="150" fill="none" stroke="#161616" stroke-width="8"/>
+<g transform="translate(-12,-14)">
+<g clip-path="url(#ch0)"><rect x="102" y="46" width="44" height="282" fill="#FFF6E5"/>
+<rect x="102" y="52" width="44" height="14" fill="#E63B2E" stroke="#161616" stroke-width="3"/>
+<rect x="102" y="104" width="44" height="24" fill="#F6C628" stroke="#161616" stroke-width="3"/>
+<rect x="102" y="166" width="44" height="10" fill="#2E6FD8" stroke="#161616" stroke-width="3"/>
+<rect x="102" y="218" width="44" height="14" fill="#E63B2E" stroke="#161616" stroke-width="3"/>
+<rect x="102" y="276" width="44" height="24" fill="#F6C628" stroke="#161616" stroke-width="3"/>
+</g>
+<path d="M102 68.0 A22.0 22.0 0 0 1 146 68.0 L146 119 Q137 128 146 137 L146 306.0 A22.0 22.0 0 0 1 102 306.0 L102 137 Q111 128 102 119 Z" fill="none" stroke="#161616" stroke-width="7" stroke-linejoin="round"/>
+<g clip-path="url(#ch1)"><rect x="162" y="150" width="44" height="178" fill="#FFF6E5"/>
+<rect x="162" y="180" width="44" height="10" fill="#F6C628" stroke="#161616" stroke-width="3"/>
+<rect x="162" y="238" width="44" height="14" fill="#2E6FD8" stroke="#161616" stroke-width="3"/>
+<rect x="162" y="274" width="44" height="24" fill="#E63B2E" stroke="#161616" stroke-width="3"/>
+</g>
+<path d="M162 172.0 A22.0 22.0 0 0 1 206 172.0 L206 187 Q197 196 206 205 L206 306.0 A22.0 22.0 0 0 1 162 306.0 L162 205 Q171 196 162 187 Z" fill="none" stroke="#161616" stroke-width="7" stroke-linejoin="round"/>
+<g clip-path="url(#ch2)"><rect x="222" y="190" width="44" height="138" fill="#FFF6E5"/>
+<rect x="222" y="196" width="44" height="18" fill="#F6C628" stroke="#161616" stroke-width="3"/>
+<rect x="222" y="260" width="44" height="10" fill="#2E6FD8" stroke="#161616" stroke-width="3"/>
+<rect x="222" y="308" width="44" height="10" fill="#E63B2E" stroke="#161616" stroke-width="3"/>
+</g>
+<path d="M222 212.0 A22.0 22.0 0 0 1 266 212.0 L266 223 Q257 232 266 241 L266 306.0 A22.0 22.0 0 0 1 222 306.0 L222 241 Q231 232 222 223 Z" fill="none" stroke="#161616" stroke-width="7" stroke-linejoin="round"/>
+<g clip-path="url(#ch3)"><rect x="282" y="236" width="40" height="92" fill="#FFF6E5"/>
+<rect x="282" y="262" width="40" height="18" fill="#2E6FD8" stroke="#161616" stroke-width="3"/>
+<rect x="282" y="302" width="40" height="24" fill="#E63B2E" stroke="#161616" stroke-width="3"/>
+</g>
+<path d="M282 256.0 A20.0 20.0 0 0 1 322 256.0 L322 253 Q313 262 322 271 L322 308.0 A20.0 20.0 0 0 1 282 308.0 L282 271 Q291 262 282 253 Z" fill="none" stroke="#161616" stroke-width="7" stroke-linejoin="round"/>
+</g>
+</svg>

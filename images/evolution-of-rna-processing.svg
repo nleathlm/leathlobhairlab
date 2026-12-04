@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Evolution of RNA processing: an mRNA strand with a red cap at one end and a stem-loop hairpin at its 3-prime end"><defs></defs><path d="M112 96 L144 96" stroke="#161616" stroke-width="12" stroke-linecap="round"/>
+<path d="M112 96 L144 96" stroke="#F6C628" stroke-width="5" stroke-linecap="round"/>
+<path d="M112 111 L144 111" stroke="#161616" stroke-width="12" stroke-linecap="round"/>
+<path d="M112 111 L144 111" stroke="#F6C628" stroke-width="5" stroke-linecap="round"/>
+<path d="M112 126 L144 126" stroke="#161616" stroke-width="12" stroke-linecap="round"/>
+<path d="M112 126 L144 126" stroke="#F6C628" stroke-width="5" stroke-linecap="round"/>
+<path d="M34 140 C54 124 74 156 94 140 L112 140 L112 84 A22 22 0 1 1 144 84 L144 140 L174 140" fill="none" stroke="#161616" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 140 C54 124 74 156 94 140 L112 140 L112 84 A22 22 0 1 1 144 84 L144 140 L174 140" fill="none" stroke="#2E6FD8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="26" cy="140" r="11" fill="#E63B2E" stroke="#161616" stroke-width="6"/></svg>
